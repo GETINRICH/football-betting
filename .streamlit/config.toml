@@ -1,0 +1,7 @@
+# Streamlit 設定。Streamlit Cloud でもそのまま使われる。
+[theme]
+primaryColor = "#2e7d32"
+base = "light"
+
+[browser]
+gatherUsageStats = false

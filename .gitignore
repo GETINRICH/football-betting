@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+
+# data/raw のCSVは原則コミットしないが、デモ用サンプルは許可する。
+# （Streamlit Cloud で初期データを表示するため）
+data/raw/*.csv
+!data/raw/E0_2324.csv

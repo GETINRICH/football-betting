@@ -1,0 +1,3 @@
+# テキストは LF に正規化（Streamlit Cloud は Linux 環境）。
+* text=auto eol=lf
+*.csv text eol=lf
